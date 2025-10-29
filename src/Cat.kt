@@ -1,11 +1,12 @@
 class Cat (val name: String, var age: Int, var weight: Int) {
     // Make the cat walk.
-    // Reduces weight by one
+    // Reduces weight by a specified amount based on distance
     // Should check if the weight is 5 or more
     // There is a bug - don't resolve until instructed by the exercise.
-    fun walk() :Boolean {
-        if(weight >= 5) {
-            weight--
+
+    fun walk(distance:Int) :Boolean {
+        if(weight - distance >= 5) {
+            weight-= distance
             return true
         }
         return false
